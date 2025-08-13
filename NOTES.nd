@@ -1,0 +1,16 @@
+
+What is Prometheus?
+
+It's an alert and monitoring system. It stores metrics data as time series.
+
+It scrapes metrics from the application at regular intervals.
+
+Why is it important?
+
+It allows us to track and debug problems in our applications.
+
+What is Grafana?
+
+
+Sources:
+- https://github.com/yolossn/Prometheus-Basics?tab=readme-ov-file
